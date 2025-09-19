@@ -1,0 +1,29 @@
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+main {
+  max-width: 1200px;
+  margin-inline: auto;
+}
+
+.grid_2col_1-1 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+@media (min-width: 840px) {
+  .grid_2col_1-1 {
+    gap: 50px;
+  }
+
+  .grid_2col_2-1 {
+    display: grid;
+    grid-template-columns: 6frs 3fr;
+    gap: 50px;
+  }
+  .order {
+    order: -1;
+  }
+}
